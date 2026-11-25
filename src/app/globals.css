@@ -476,6 +476,18 @@
   transform: scale(1.04);
 }
 
+.anillo-iniciales {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(4.5rem, 9vw, 7.5rem);
+  letter-spacing: 0.02em;
+  color: var(--canela);
+}
+
 @media (max-width: 899px) {
   .anillo {
     display: none;

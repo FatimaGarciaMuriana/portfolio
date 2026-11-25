@@ -7,14 +7,23 @@ export default function Hero({ site }: { site: PortfolioContent["site"] }) {
   const paragraphs = site.introduction.split(/\n\s*\n/).filter(Boolean);
   // En móvil cada parte del rol va en su línea y el separador se oculta (ver .rol-sep)
   const roleParts = site.role.split(/\s*·\s*/).filter(Boolean);
+  // Sin ilustración, el círculo muestra las iniciales del nombre (p. ej. «FG»)
+  const initials = site.name
+    .split(/\s+/)
+    .filter(Boolean)
+    .slice(0, 2)
+    .map((word) => word[0].toUpperCase())
+    .join("");
 
   return (
     <section id="inicio" className="portada" aria-labelledby="titulo-portada">
       <span aria-hidden="true" className="anillo">
-        {site.illustration && (
+        {site.illustration ? (
           <span className="anillo-imagen" style={{ position: "absolute" }}>
             <Image src={site.illustration} alt="" fill sizes="(min-width: 900px) 26vw, 0px" priority />
           </span>
+        ) : (
+          initials && <span className="anillo-imagen anillo-iniciales">{initials}</span>
         )}
       </span>
       <span aria-hidden="true" className="circulo circulo-1" />

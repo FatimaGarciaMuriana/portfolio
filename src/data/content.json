@@ -20,7 +20,7 @@
     "seoTitle": "Fátima García Muriana · Desarrolladora web junior",
     "seoDescription": "Portfolio de Fátima García Muriana, desarrolladora web junior. React, Next.js, TypeScript, Java y Spring Boot. Disponible en remoto o en Sevilla y alrededores.",
     "ogImage": "",
-    "illustration": "/ilustraciones/avatar.webp"
+    "illustration": ""
   },
   "sections": {
     "projects": {
@@ -121,7 +121,7 @@
   "experience": [
     {
       "id": "upo",
-      "period": "Feb 2025 – May 2025",
+      "period": "Feb 2026 – May 2026",
       "title": "Desarrolladora web en prácticas",
       "place": "Universidad Pablo de Olavide · Biblioteca CRAI, Sevilla",
       "description": "Optimización de scripts SQL en bases de datos MySQL mediante revisión y mejora de consultas, procedimientos almacenados y triggers. Desarrollo y mantenimiento de funcionalidades en PHP, resolución de incidencias y participación en una migración completa de Bootstrap 3 a Bootstrap 5.",

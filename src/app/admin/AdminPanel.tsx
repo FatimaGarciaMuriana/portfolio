@@ -288,7 +288,7 @@ export default function AdminPanel({ initialContent }: { initialContent: Portfol
           <Field label="LinkedIn" value={content.site.linkedin} onChange={(linkedin) => updateSite({ linkedin })} />
           <Field label="Título SEO" value={content.site.seoTitle} onChange={(seoTitle) => updateSite({ seoTitle })} hint="Máximo 70 caracteres" />
           <Field label="Imagen para redes (Open Graph)" value={content.site.ogImage} onChange={(ogImage) => updateSite({ ogImage })} />
-          <Field label="Ilustración de la portada" value={content.site.illustration} onChange={(illustration) => updateSite({ illustration })} hint="Va dentro del círculo dorado (solo en escritorio)" />
+          <Field label="Ilustración de la portada" value={content.site.illustration} onChange={(illustration) => updateSite({ illustration })} hint="Va dentro del círculo dorado (solo en escritorio). Si está vacío, se muestran tus iniciales" />
           <label className="admin-campo">
             Subir ilustración
             <input type="file" accept="image/png,image/jpeg,image/webp" onChange={(event) => upload(event, (illustration) => updateSite({ illustration }))} />
