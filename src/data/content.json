@@ -6,7 +6,7 @@
     "introduction": "Me gusta construir webs completas, desde la base de datos hasta el último detalle de la interfaz. Trabajo con React, Next.js y TypeScript en el frontend, y con Java, Spring Boot y MySQL en el backend.\n\nHice prácticas en la Universidad Pablo de Olavide, donde optimicé consultas MySQL, desarrollé funcionalidades en PHP y participé en la migración de Bootstrap 3 a Bootstrap 5. Mi proyecto actual es LOWME, mi tienda online: ya está publicada y sigo mejorándola.",
     "location": "Sevilla · en remoto o presencial",
     "email": "fatimagarciamuriana95@gmail.com",
-    "github": "https://github.com/FatimaGarM",
+    "github": "https://github.com/FatimaGarciaMuriana",
     "linkedin": "https://www.linkedin.com/in/fatimagarciamuriana/",
     "cvUrl": "/CV_Fatima_Garcia_Muriana.pdf",
     "heroTags": [
@@ -51,7 +51,7 @@
       "description": "Carta digital con código QR para pedir desde la mesa sin registrarse, y paneles para camareros, cocina y gerencia: pedidos en tiempo real, cobros y división de cuentas, empleados, proveedores y estadísticas.",
       "image": "/projects/restaurante.webp",
       "multimedia": "",
-      "url": "https://github.com/FatimaGarM/plataforma-gestion-restaurantes",
+      "url": "https://github.com/FatimaGarciaMuriana/plataforma-gestion-restaurantes",
       "repo": "",
       "year": "2026",
       "tags": [
@@ -102,7 +102,7 @@
       "image": "/projects/github-insights.webp",
       "multimedia": "",
       "url": "https://github-repo-insights.vercel.app",
-      "repo": "https://github.com/FatimaGarM/github-repo-insights",
+      "repo": "https://github.com/FatimaGarciaMuriana/github-repo-insights",
       "year": "2026",
       "tags": [
         "Next.js",

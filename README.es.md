@@ -55,4 +55,4 @@ El panel guarda en el disco: funciona en local y en un servidor Node normal. En 
 
 ## Contacto
 
-[GitHub](https://github.com/FatimaGarM) · [LinkedIn](https://www.linkedin.com/in/fatimagarciamuriana/)
+[GitHub](https://github.com/FatimaGarciaMuriana) · [LinkedIn](https://www.linkedin.com/in/fatimagarciamuriana/)

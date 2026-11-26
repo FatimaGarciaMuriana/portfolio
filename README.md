@@ -55,4 +55,4 @@ The panel saves to the file system, which works locally and on a regular Node se
 
 ## Contact
 
-[GitHub](https://github.com/FatimaGarM) · [LinkedIn](https://www.linkedin.com/in/fatimagarciamuriana/)
+[GitHub](https://github.com/FatimaGarciaMuriana) · [LinkedIn](https://www.linkedin.com/in/fatimagarciamuriana/)
